@@ -1,5 +1,3 @@
-## Milestones
-
 ### Feature/simple-fallback ✅
 
 Permite enviar um texto para diferentes LLMs com fallback automático.
