@@ -183,7 +183,7 @@ Saída, caminho feliz
 
 Make sure the API selects between gpu and cpu depending on the machine.
 
-### Feature/nvidia-async
+### Feature/nvidia-async ✅
 
 Make sure the API handle async `classifier.py` requests.
 
