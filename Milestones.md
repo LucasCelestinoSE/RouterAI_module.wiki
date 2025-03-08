@@ -211,3 +211,7 @@ Create persistency with history of conversation with the user
 Permite monitorar o valor gasto por requisição ou por período, levando em consideração o modelo de cobrança de cada provedor. 
 
 ### Feature/memória-das-ias
+
+### Feature/chat-token-usage-tracking
+
+https://python.langchain.com/docs/how_to/chat_token_usage_tracking/
