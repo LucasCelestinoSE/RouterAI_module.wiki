@@ -189,8 +189,14 @@ Make sure the API handle async `classifier.py` requests.
 
 ### Feature/RAG-simple
 
-Send the documents, then the question and get the answer.
-local storage, session or cookie, don't know which one is better.
+
+|**Endpoint**|**Method**|**Description**|
+|---|---|---|
+|`/v1/rag/store`|`POST`|Store document embeddings (returns or requires a token)|
+|`/v1/rag/query/{token}`|`GET`|Retrieve documents linked to the token|
+|`/v1/rag/invoke/{token}`|`POST`|Query + LLM response generation using retrieved docs|
+|`/v1/rag/delete/{token}`|`DELETE`|Delete a specific document linked to a token|
+
 
 ### Feature/monitoring-db
 
