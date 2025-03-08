@@ -205,3 +205,9 @@ Create a database to store the monitoring data.
 ### Feature/history-by-cookies
 
 Create persistency with history of conversation with the user
+
+### Feature/monitoramento-de-custo
+
+Permite monitorar o valor gasto por requisição ou por período, levando em consideração o modelo de cobrança de cada provedor. 
+
+### Feature/memória-das-ias
