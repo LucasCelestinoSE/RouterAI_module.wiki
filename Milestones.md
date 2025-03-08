@@ -215,3 +215,7 @@ Permite monitorar o valor gasto por requisição ou por período, levando em con
 ### Feature/chat-token-usage-tracking
 
 https://python.langchain.com/docs/how_to/chat_token_usage_tracking/
+
+### Feature/chat-model-caching
+
+https://python.langchain.com/docs/how_to/chat_model_caching/
