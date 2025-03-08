@@ -195,3 +195,7 @@ local storage, session or cookie, don't know which one is better.
 ### Feature/monitoring-db
 
 Create a database to store the monitoring data.
+
+### Feature/history-by-cookies
+
+Create persistency with history of conversation with the user
